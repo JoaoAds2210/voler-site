@@ -1,0 +1,244 @@
+.navbar {
+  width: 100%;
+  left: 0;
+  z-index: 1000;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+}
+
+.absolute {
+  position: absolute;
+  top: 0;
+  height: 85px;
+  background-color: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.absolute .link {
+  color: var(--color-white);
+}
+
+.absolute .logoText {
+  color: var(--color-white);
+}
+
+.absolute .logoIcon {
+  color: var(--color-white);
+}
+
+.absolute .mobileMenuBtn {
+  color: var(--color-white);
+}
+
+.scrolled {
+  position: fixed;
+  top: 0;
+  height: 70px;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+  border-bottom: 1px solid rgba(0, 82, 204, 0.08);
+  animation: slideIn 0.3s ease-in-out;
+}
+
+.scrolled .link {
+  color: var(--color-primary-dark);
+}
+
+.scrolled .logoText {
+  color: var(--color-primary-dark);
+}
+
+.scrolled .logoIcon {
+  color: var(--color-primary);
+}
+
+.scrolled .mobileMenuBtn {
+  color: var(--color-primary-dark);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width-container);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 900;
+  font-size: 1.35rem;
+  letter-spacing: 0.05em;
+  transition: var(--transition-smooth);
+}
+
+.logoText {
+  transition: var(--transition-smooth);
+}
+
+.logoAccent {
+  color: var(--color-primary);
+}
+
+.logoIcon {
+  transition: var(--transition-smooth);
+}
+
+.navLinks {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+}
+
+.link {
+  font-weight: 600;
+  font-size: 0.95rem;
+  position: relative;
+  padding: 0.5rem 0;
+  transition: var(--transition-smooth);
+}
+
+.link:hover {
+  opacity: 0.8;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--color-primary);
+  transition: var(--transition-smooth);
+}
+
+.link.active::after,
+.link:hover::after {
+  width: 100%;
+}
+
+.absolute .link.active {
+  color: var(--color-white);
+  opacity: 1;
+}
+
+.scrolled .link.active {
+  color: var(--color-primary);
+}
+
+.navCta {
+  display: block;
+}
+
+.mobileMenuBtn {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Mobile Drawer Styles */
+.mobileDrawer {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 100%;
+  background-color: var(--color-white);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border-bottom: 2px solid var(--color-primary-light);
+  padding: 2rem;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  animation: fadeInDown 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mobileLinks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.mobileLink {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  display: block;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--color-gray-light);
+}
+
+.mobileActive {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+.mobileCtaItem {
+  margin-top: 1rem;
+}
+
+.mobileCtaItem a {
+  width: 100%;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive queries */
+@media (max-width: 768px) {
+  .navLinks {
+    display: none;
+  }
+  
+  .navCta {
+    display: none;
+  }
+  
+  .mobileMenuBtn {
+    display: block;
+  }
+  
+  .absolute {
+    height: 70px;
+  }
+  
+  /* Menu open adjustments to force layout changes */
+  .menuOpen.absolute {
+    background-color: var(--color-white);
+  }
+  .menuOpen.absolute .logoText {
+    color: var(--color-primary-dark);
+  }
+  .menuOpen.absolute .logoIcon {
+    color: var(--color-primary);
+  }
+  .menuOpen.absolute .mobileMenuBtn {
+    color: var(--color-primary-dark);
+  }
+}

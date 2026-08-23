@@ -108,25 +108,30 @@
 
 .pricingCard {
   background: var(--color-white);
-  border: 1px solid var(--color-primary-light);
-  border-radius: 8px;
+  border: 1px solid #E2E8F0; /* Surgical border */
+  border-radius: 16px; /* Modern 16px radius for large cards */
   padding: 2rem;
   display: flex;
   flex-direction: column;
   transition: var(--transition-smooth);
   position: relative;
   overflow: hidden;
+  box-shadow: 0 4px 30px rgba(15, 23, 42, 0.015);
 }
 
 .pricingCard:hover {
-  transform: translateY(-5px);
+  transform: translateY(-4px); /* Modern lift */
   border-color: var(--color-primary);
-  box-shadow: 0 10px 20px rgba(0, 82, 204, 0.06);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05); /* Soft diffuse shadow */
 }
 
 .pricingFeatured {
   border: 2px solid var(--color-primary);
-  box-shadow: 0 10px 25px rgba(0, 82, 204, 0.08);
+  box-shadow: 0 4px 30px rgba(0, 82, 204, 0.04);
+}
+
+.pricingFeatured:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 82, 204, 0.1);
 }
 
 .badgePopular {
@@ -195,15 +200,17 @@
 
 .sectorCard {
   background: var(--color-white);
-  border: 1px solid var(--color-primary-light);
-  border-radius: 8px;
+  border: 1px solid #E2E8F0; /* Surgical border */
+  border-radius: 12px; /* Fixed 12px radius */
   padding: 2rem;
+  box-shadow: 0 4px 30px rgba(15, 23, 42, 0.015);
   transition: var(--transition-smooth);
 }
 
 .sectorCard:hover {
+  transform: translateY(-4px); /* Modern lift */
   border-color: var(--color-primary);
-  box-shadow: 0 4px 15px rgba(0, 82, 204, 0.04);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05); /* Soft diffuse shadow */
 }
 
 .sectorIcon {

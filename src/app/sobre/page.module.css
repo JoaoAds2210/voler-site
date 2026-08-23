@@ -70,17 +70,17 @@
 
 .valueCard {
   background: var(--color-white);
-  border: 1px solid var(--color-primary-light);
-  border-radius: 8px;
+  border: 1px solid #E2E8F0; /* Surgical border */
+  border-radius: 12px; /* Fixed 12px radius */
   padding: 2.5rem 2rem;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.01);
+  box-shadow: 0 4px 30px rgba(15, 23, 42, 0.015);
   transition: var(--transition-smooth);
 }
 
 .valueCard:hover {
-  transform: translateY(-5px);
+  transform: translateY(-4px); /* Modern lift */
   border-color: var(--color-primary);
-  box-shadow: 0 10px 15px rgba(0, 82, 204, 0.05);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05); /* Soft diffuse shadow */
 }
 
 .valueIconWrapper {
@@ -119,8 +119,9 @@
 .statCard {
   background: var(--color-white);
   padding: 2rem;
-  border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.01);
+  border: 1px solid #E2E8F0; /* Surgical border */
+  border-radius: 12px; /* Fixed 12px radius */
+  box-shadow: 0 4px 30px rgba(15, 23, 42, 0.015);
 }
 
 .statNumber {

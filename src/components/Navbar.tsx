@@ -3,7 +3,8 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Cloud, Menu, X, PhoneCall } from "lucide-react";
+import { Menu, X, PhoneCall } from "lucide-react";
+import Image from "next/image";
 import styles from "./Navbar.module.css";
 
 export default function Navbar() {
@@ -37,6 +38,7 @@ export default function Navbar() {
     { label: "Início", path: "/" },
     { label: "Sobre Nós", path: "/sobre" },
     { label: "Serviços", path: "/servicos" },
+    { label: "Blog", path: "/blog" },
   ];
 
   const handleLinkClick = () => {
@@ -52,10 +54,14 @@ export default function Navbar() {
       <div className={styles.container}>
         {/* Brand Logo */}
         <Link href="/" className={styles.logo} onClick={handleLinkClick}>
-          <Cloud className={styles.logoIcon} size={28} />
-          <span className={styles.logoText}>
-            VOLER <span className={styles.logoAccent}>CLOUD</span>
-          </span>
+          <Image
+            src="/logo.png"
+            alt="Voler Cloud"
+            width={108}
+            height={40}
+            priority
+            className={styles.logoImage}
+          />
         </Link>
 
         {/* Desktop Links */}
@@ -75,7 +81,7 @@ export default function Navbar() {
           })}
         </ul>
 
-        {/* CTA Red Button */}
+        {/* CTA Button */}
         <div className={styles.navCta}>
           <a
             href="https://wa.me/5511958033100?text=Olá, gostaria de falar com um especialista sobre soluções Google Cloud."

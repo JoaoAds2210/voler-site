@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ShieldCheck, TrendingUp, Zap, ArrowRight, CheckCircle2, Cloud, Sparkles, Activity } from "lucide-react";
+import { TrendingUp, ArrowRight, CheckCircle2, Cloud, Sparkles, Activity, Coins } from "lucide-react";
 import styles from "./page.module.css";
 
 export default function Home() {
@@ -84,34 +84,68 @@ export default function Home() {
           </div>
 
           <div className={styles.featuresGrid}>
-            <div className={styles.featureCard}>
+            {/* Card 1: Gestão de Custos & FinOps (Large - 2/3) */}
+            <div className={`${styles.featureCard} ${styles.featureCardLarge}`}>
               <div className={styles.featureIconWrapper}>
-                <ShieldCheck size={26} />
+                <TrendingUp size={24} strokeWidth={1.5} />
               </div>
-              <h3 className={styles.featureTitle}>Segurança Avançada</h3>
+              <h3 className={styles.featureTitle}>Gestão de Custos & FinOps</h3>
               <p className={styles.featureDesc}>
-                Implementamos as melhores práticas do Google Security Command Center, garantindo que sua infraestrutura nasça e permaneça segura sob políticas corporativas rigorosas.
+                Reduza drasticamente seus gastos de nuvem. Através de monitoramento contínuo, eliminação de recursos ociosos e compra inteligente, garantimos a máxima performance financeira em GCP.
               </p>
+              <div className={styles.pillsContainer}>
+                <span className={styles.pill}>FinOps</span>
+                <span className={styles.pill}>GCP Cost Management</span>
+                <span className={styles.pill}>Recommender</span>
+              </div>
             </div>
 
-            <div className={styles.featureCard}>
+            {/* Card 2: Faturamento Local em Reais (Small - 1/3) */}
+            <div className={`${styles.featureCard} ${styles.featureCardSmall}`}>
               <div className={styles.featureIconWrapper}>
-                <TrendingUp size={26} />
+                <Coins size={24} strokeWidth={1.5} />
               </div>
-              <h3 className={styles.featureTitle}>Economia Real</h3>
+              <h3 className={styles.featureTitle}>Faturamento Local (R$)</h3>
               <p className={styles.featureDesc}>
-                Nosso foco total em GCP nos permite identificar economias e otimizações financeiras (FinOps) que generalistas não veem. Reduza sua fatura de nuvem, não sua performance.
+                Acabe com as oscilações cambiais e impostos internacionais complexos. Fature seu consumo Google Cloud localmente em Reais (R$) de forma simplificada por boleto.
               </p>
+              <div className={styles.pillsContainer}>
+                <span className={styles.pill}>Boleto Corporativo</span>
+                <span className={styles.pill}>Faturamento Local</span>
+                <span className={styles.pill}>Sem IOF</span>
+              </div>
             </div>
 
-            <div className={styles.featureCard}>
+            {/* Card 3: Inteligência Artificial (Small - 1/3) */}
+            <div className={`${styles.featureCard} ${styles.featureCardSmall}`}>
               <div className={styles.featureIconWrapper}>
-                <Zap size={26} />
+                <Sparkles size={24} strokeWidth={1.5} />
               </div>
-              <h3 className={styles.featureTitle}>Inovação Ágil</h3>
+              <h3 className={styles.featureTitle}>Inteligência Artificial</h3>
               <p className={styles.featureDesc}>
-                Estamos sempre à frente, prontos para projetar e implementar as últimas soluções de IA generativa (Vertex AI, Gemini) e contêineres resilientes (Google Kubernetes Engine - GKE).
+                Implemente soluções revolucionárias com Vertex AI e Gemini. Traga inovação operacional e multiplique a produtividade da sua equipe com o uso estratégico de dados.
               </p>
+              <div className={styles.pillsContainer}>
+                <span className={styles.pill}>Gemini AI</span>
+                <span className={styles.pill}>Vertex AI</span>
+                <span className={styles.pill}>BigQuery ML</span>
+              </div>
+            </div>
+
+            {/* Card 4: Infraestrutura & GKE (Large - 2/3) */}
+            <div className={`${styles.featureCard} ${styles.featureCardLarge}`}>
+              <div className={styles.featureIconWrapper}>
+                <Cloud size={24} strokeWidth={1.5} />
+              </div>
+              <h3 className={styles.featureTitle}>Infraestrutura de Nuvem e GKE</h3>
+              <p className={styles.featureDesc}>
+                Aloque suas aplicações de forma robusta e escalável no Google Kubernetes Engine (GKE) com alta disponibilidade, segurança Zero Trust de ponta e monitoramento proativo.
+              </p>
+              <div className={styles.pillsContainer}>
+                <span className={styles.pill}>GKE</span>
+                <span className={styles.pill}>Compute Engine</span>
+                <span className={styles.pill}>Zero Trust</span>
+              </div>
             </div>
           </div>
         </div>
@@ -171,6 +205,104 @@ export default function Home() {
                 </p>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Blog/Insights Section */}
+      <section className="section" style={{ backgroundColor: "var(--color-white)" }}>
+        <div className="container">
+          <div className="text-center">
+            <h2 className="title-main">Insights & Conhecimento</h2>
+            <p className="subtitle-main">
+              Fique por dentro das últimas novidades sobre infraestrutura de nuvem, otimização de custos (FinOps) e Inteligência Artificial corporativa.
+            </p>
+          </div>
+
+          <div className={styles.blogGrid}>
+            {/* Blog Post 1 */}
+            <article className={styles.blogCard}>
+              <div>
+                <div className={styles.blogMeta}>
+                  <span>23 Ago, 2026</span>
+                  <span>5 min de leitura</span>
+                </div>
+                <h3 className={styles.blogTitle}>
+                  5 Estratégias de FinOps para Reduzir sua Fatura Google Cloud hoje
+                </h3>
+                <p className={styles.blogDesc}>
+                  Aprenda como monitorar recursos ociosos, implementar descontos por compromisso (CUDs) e cortar até 40% dos custos invisíveis no GCP.
+                </p>
+              </div>
+              <div>
+                <div className={styles.pillsContainer} style={{ marginTop: 0, marginBottom: "1.5rem" }}>
+                  <span className={styles.pill}>FinOps</span>
+                  <span className={styles.pill}>GCP</span>
+                  <span className={styles.pill}>Otimização</span>
+                </div>
+                <Link href="/blog/estrategias-finops-google-cloud" className={styles.blogLink}>
+                  Ler Artigo <ArrowRight size={16} />
+                </Link>
+              </div>
+            </article>
+
+            {/* Blog Post 2 */}
+            <article className={styles.blogCard}>
+              <div>
+                <div className={styles.blogMeta}>
+                  <span>18 Ago, 2026</span>
+                  <span>7 min de leitura</span>
+                </div>
+                <h3 className={styles.blogTitle}>
+                  Como a Vertex AI está acelerando a adoção de IA Generativa nas Empresas
+                </h3>
+                <p className={styles.blogDesc}>
+                  Conheça as possibilidades dos modelos Gemini no ecossistema Vertex AI para otimizar processos de forma blindada e com privacidade total de dados.
+                </p>
+              </div>
+              <div>
+                <div className={styles.pillsContainer} style={{ marginTop: 0, marginBottom: "1.5rem" }}>
+                  <span className={styles.pill}>Vertex AI</span>
+                  <span className={styles.pill}>Gemini AI</span>
+                  <span className={styles.pill}>IA Generativa</span>
+                </div>
+                <Link href="/blog/vertex-ai-ia-generativa-empresas" className={styles.blogLink}>
+                  Ler Artigo <ArrowRight size={16} />
+                </Link>
+              </div>
+            </article>
+
+            {/* Blog Post 3 */}
+            <article className={styles.blogCard}>
+              <div>
+                <div className={styles.blogMeta}>
+                  <span>10 Ago, 2026</span>
+                  <span>6 min de leitura</span>
+                </div>
+                <h3 className={styles.blogTitle}>
+                  Migração GCP Segura: Práticas recomendadas de Zero Trust para sua nuvem
+                </h3>
+                <p className={styles.blogDesc}>
+                  Guia definitivo para estruturar políticas de segurança e controle de acessos (IAM) na migração de cargas de trabalho corporativas críticas.
+                </p>
+              </div>
+              <div>
+                <div className={styles.pillsContainer} style={{ marginTop: 0, marginBottom: "1.5rem" }}>
+                  <span className={styles.pill}>Segurança</span>
+                  <span className={styles.pill}>Zero Trust</span>
+                  <span className={styles.pill}>IAM</span>
+                </div>
+                <Link href="/blog/migracao-gcp-segura-zero-trust" className={styles.blogLink}>
+                  Ler Artigo <ArrowRight size={16} />
+                </Link>
+              </div>
+            </article>
+          </div>
+
+          <div className={styles.blogCtaWrapper}>
+            <Link href="/blog" className="btn-secondary">
+              Ver Todos os Artigos
+            </Link>
           </div>
         </div>
       </section>

@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Cloud, Mail, Phone, MapPin, PhoneCall } from "lucide-react";
+import { Mail, Phone, MapPin, PhoneCall } from "lucide-react";
+import Image from "next/image";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -11,12 +12,15 @@ export default function Footer() {
         <div className={styles.grid}>
           {/* Company Brief & Logo */}
           <div className={styles.about}>
-            <div className={styles.logo}>
-              <Cloud className={styles.logoIcon} size={28} />
-              <span className={styles.logoText}>
-                VOLER <span className={styles.logoAccent}>CLOUD</span>
-              </span>
-            </div>
+            <Link href="/" className={styles.logo}>
+              <Image
+                src="/logo.png"
+                alt="Voler Cloud"
+                width={108}
+                height={40}
+                className={styles.logoImage}
+              />
+            </Link>
             <p className={styles.briefText}>
               Somos o seu parceiro especialista Google Cloud. Ajudamos sua empresa a migrar, otimizar e inovar usando a melhor tecnologia de nuvem e inteligência artificial do mercado.
             </p>
@@ -54,6 +58,9 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/servicos">Serviços</Link>
+              </li>
+              <li>
+                <Link href="/blog">Blog</Link>
               </li>
             </ul>
           </div>

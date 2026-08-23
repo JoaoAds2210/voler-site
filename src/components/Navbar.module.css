@@ -19,14 +19,6 @@
   color: var(--color-white);
 }
 
-.absolute .logoText {
-  color: var(--color-white);
-}
-
-.absolute .logoIcon {
-  color: var(--color-white);
-}
-
 .absolute .mobileMenuBtn {
   color: var(--color-white);
 }
@@ -47,14 +39,6 @@
   color: var(--color-primary-dark);
 }
 
-.scrolled .logoText {
-  color: var(--color-primary-dark);
-}
-
-.scrolled .logoIcon {
-  color: var(--color-primary);
-}
-
 .scrolled .mobileMenuBtn {
   color: var(--color-primary-dark);
 }
@@ -72,22 +56,15 @@
 .logo {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  font-weight: 900;
-  font-size: 1.35rem;
-  letter-spacing: 0.05em;
   transition: var(--transition-smooth);
 }
 
-.logoText {
-  transition: var(--transition-smooth);
-}
-
-.logoAccent {
-  color: var(--color-primary);
-}
-
-.logoIcon {
+.logoImage {
+  display: block;
+  width: auto;
+  height: 40px;
+  max-width: 150px;
+  object-fit: contain;
   transition: var(--transition-smooth);
 }
 

@@ -21,17 +21,18 @@
 }
 
 .logo {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  font-weight: 900;
-  font-size: 1.35rem;
-  letter-spacing: 0.05em;
   margin-bottom: 1.5rem;
+  transition: var(--transition-smooth);
 }
 
-.logoAccent {
-  color: var(--color-primary-light);
+.logoImage {
+  display: block;
+  width: auto;
+  height: 40px;
+  max-width: 150px;
+  object-fit: contain;
 }
 
 .briefText {
